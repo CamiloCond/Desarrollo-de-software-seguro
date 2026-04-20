@@ -12,5 +12,6 @@
 			return $pdo;
 		}
         // Prueba sonarqube
+        //prueba sonarqube2
 	}
 ?>
